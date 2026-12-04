@@ -21,7 +21,7 @@ else:
     #1. All the uppercase characters (A-Z)
     #2. All the lowercase characters (a-z)
     #3. All the digits (0-9)
-    #4.
+    #4. 
     characters = string.ascii_uppercase + string.ascii_lowercase + string.digits + string.punctuation
     i=1
     while i<=length :
